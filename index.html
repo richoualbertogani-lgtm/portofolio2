@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lyra Rahmadina Efendi — Portofolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Nunito:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">LRE</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#about">Profil</a></li>
+          <li><a href="#skills">Keahlian</a></li>
+          <li><a href="#projects">Karya</a></li>
+          <li><a href="#contact">Kontak</a></li>
+        </ul>
+      </nav>
+      <button class="burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="#about" class="mob-link">Profil</a></li>
+        <li><a href="#skills" class="mob-link">Keahlian</a></li>
+        <li><a href="#projects" class="mob-link">Karya</a></li>
+        <li><a href="#contact" class="mob-link">Kontak</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero">
+    <div class="hero-bg-circle c1"></div>
+    <div class="hero-bg-circle c2"></div>
+    <div class="hero-content reveal">
+      <span class="hero-tag">✦ Portofolio Pribadi</span>
+      <h1 class="hero-name">
+        Lyra<br /><em>Rahmadina</em><br />Efendi
+      </h1>
+      <p class="hero-sub">Pelajar · Kreatif · Penuh Semangat</p>
+      <div class="hero-actions">
+        <a href="#about" class="btn btn-primary">Kenali Saya</a>
+        <a href="#contact" class="btn btn-ghost">Hubungi Saya</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT / IDENTITAS ===== -->
+  <section id="about">
+    <div class="container">
+      <div class="section-label reveal">— Tentang Saya</div>
+      <h2 class="section-title reveal">Identitas <em>Lengkap</em></h2>
+
+      <div class="about-grid">
+        <!-- Avatar Card -->
+        <div class="avatar-card reveal">
+          <div class="avatar-ring">
+            <div class="avatar-initials">LRE</div>
+          </div>
+          <h3 class="avatar-name">Lyra Rahmadina Efendi</h3>
+          <p class="avatar-role">Siswi · Pelajar Aktif</p>
+          <div class="avatar-badge">✦ Available for Projects</div>
+        </div>
+
+        <!-- Info Cards -->
+        <div class="info-grid">
+          <div class="info-card reveal">
+            <div class="info-icon">🎂</div>
+            <div class="info-content">
+              <span class="info-label">Tanggal Lahir</span>
+              <span class="info-value">22 Juli 2010</span>
+            </div>
+          </div>
+
+          <div class="info-card reveal">
+            <div class="info-icon">📧</div>
+            <div class="info-content">
+              <span class="info-label">Email</span>
+              <a href="mailto:lirarahmadinaefendi@gmail.com" class="info-value info-link">
+                lirarahmadinaefendi@gmail.com
+              </a>
+            </div>
+          </div>
+
+          <div class="info-card reveal">
+            <div class="info-icon">💬</div>
+            <div class="info-content">
+              <span class="info-label">WhatsApp</span>
+              <a href="https://wa.me/6285810410569" target="_blank" class="info-value info-link">
+                +62 858-1041-0569
+              </a>
+            </div>
+          </div>
+
+          <div class="info-card reveal">
+            <div class="info-icon">📍</div>
+            <div class="info-content">
+              <span class="info-label">Alamat</span>
+              <span class="info-value">Jln Raya Puncak Baja, Cibogo<br />RT 02 / RW 04</span>
+            </div>
+          </div>
+
+          <div class="info-card reveal">
+            <div class="info-icon">🎂</div>
+            <div class="info-content">
+              <span class="info-label">Usia</span>
+              <span class="info-value" id="ageDisplay">—</span>
+            </div>
+          </div>
+
+          <div class="info-card reveal">
+            <div class="info-icon">🌟</div>
+            <div class="info-content">
+              <span class="info-label">Status</span>
+              <span class="info-value">Aktif Belajar</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bio -->
+      <div class="bio-block reveal">
+        <p>
+          Halo! Saya <strong>Lyra Rahmadina Efendi</strong>, seorang pelajar muda yang penuh semangat dan kreativitas.
+          Saya percaya bahwa setiap orang memiliki potensi luar biasa yang perlu terus dikembangkan.
+          Dengan semangat belajar yang tinggi, saya selalu berusaha memberikan yang terbaik dalam setiap hal yang saya kerjakan.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-label reveal">— Kemampuan</div>
+      <h2 class="section-title reveal">Keahlian & <em>Minat</em></h2>
+
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <div class="skill-icon">✍️</div>
+          <h3>Menulis</h3>
+          <p>Menulis cerita, puisi, dan konten kreatif yang ekspresif dan bermakna.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="80%"></div></div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon">🎨</div>
+          <h3>Desain Kreatif</h3>
+          <p>Mendesain visual yang menarik dengan estetika yang kuat dan harmonis.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="70%"></div></div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon">💻</div>
+          <h3>Teknologi</h3>
+          <p>Mempelajari dunia digital, pemrograman dasar, dan tools modern.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="65%"></div></div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon">🗣️</div>
+          <h3>Komunikasi</h3>
+          <p>Berbicara di depan umum, diskusi, dan membangun relasi yang baik.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="85%"></div></div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon">📚</div>
+          <h3>Riset & Literasi</h3>
+          <p>Membaca, mencari informasi, dan menganalisis berbagai sumber.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="75%"></div></div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon">🤝</div>
+          <h3>Kerja Tim</h3>
+          <p>Berkolaborasi, saling mendukung, dan mencapai tujuan bersama.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="90%"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS / KARYA ===== -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-label reveal">— Karya</div>
+      <h2 class="section-title reveal">Proyek & <em>Pencapaian</em></h2>
+
+      <div class="projects-grid">
+        <div class="project-card reveal">
+          <div class="project-num">01</div>
+          <div class="project-tag">Tugas Sekolah</div>
+          <h3 class="project-title">Makalah Penelitian</h3>
+          <p class="project-desc">Karya tulis ilmiah tentang lingkungan dan kehidupan sosial masyarakat modern.</p>
+          <div class="project-footer">
+            <span class="project-tech">Riset</span>
+            <span class="project-tech">Penulisan</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-num">02</div>
+          <div class="project-tag">Kreatif</div>
+          <h3 class="project-title">Kumpulan Puisi</h3>
+          <p class="project-desc">Kumpulan puisi dan prosa tentang alam, harapan, dan perjalanan hidup seorang remaja.</p>
+          <div class="project-footer">
+            <span class="project-tech">Sastra</span>
+            <span class="project-tech">Kreativitas</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-num">03</div>
+          <div class="project-tag">Digital</div>
+          <h3 class="project-title">Portofolio Web</h3>
+          <p class="project-desc">Website portofolio pribadi yang elegan untuk menampilkan identitas dan karya secara profesional.</p>
+          <div class="project-footer">
+            <span class="project-tech">HTML</span>
+            <span class="project-tech">CSS</span>
+            <span class="project-tech">JS</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-label reveal">— Kontak</div>
+      <h2 class="section-title reveal">Mari <em>Terhubung</em></h2>
+
+      <div class="contact-wrapper reveal">
+        <div class="contact-text">
+          <p>Punya proyek, pertanyaan, atau sekadar ingin menyapa? Jangan ragu untuk menghubungi saya melalui email atau WhatsApp. Saya akan senang mendengar dari Anda!</p>
+          <div class="contact-links">
+            <a href="mailto:lirarahmadinaefendi@gmail.com" class="contact-item">
+              <span class="ci-icon">📧</span>
+              <div>
+                <small>Email</small>
+                <span>lirarahmadinaefendi@gmail.com</span>
+              </div>
+            </a>
+            <a href="https://wa.me/6285810410569" target="_blank" class="contact-item">
+              <span class="ci-icon">💬</span>
+              <div>
+                <small>WhatsApp</small>
+                <span>+62 858-1041-0569</span>
+              </div>
+            </a>
+            <div class="contact-item no-link">
+              <span class="ci-icon">📍</span>
+              <div>
+                <small>Lokasi</small>
+                <span>Jln Raya Puncak Baja, Cibogo RT 02/RW 04</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="contact-form-box">
+          <h3>Kirim Pesan</h3>
+          <div class="form-group">
+            <label for="senderName">Nama Anda</label>
+            <input type="text" id="senderName" placeholder="Masukkan nama..." />
+          </div>
+          <div class="form-group">
+            <label for="senderEmail">Email Anda</label>
+            <input type="email" id="senderEmail" placeholder="email@contoh.com" />
+          </div>
+          <div class="form-group">
+            <label for="senderMsg">Pesan</label>
+            <textarea id="senderMsg" rows="4" placeholder="Tulis pesan di sini..."></textarea>
+          </div>
+          <button class="btn btn-primary full-width" id="sendBtn">Kirim Pesan ✦</button>
+          <div id="formFeedback" class="form-feedback"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <footer id="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">LRE</div>
+      <p class="footer-text">Lyra Rahmadina Efendi · Cibogo, Jawa Barat</p>
+      <p class="footer-copy">© <span id="footerYear"></span> — Dibuat dengan ✦ dan semangat</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
